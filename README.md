@@ -1,5 +1,9 @@
 ## Support me
-[![donationalerts](https://files.catbox.moe/c410ko.svg)](https://www.donationalerts.com/r/slyph_mp4) [![patreon](https://files.catbox.moe/1vkdf8.svg)](https://www.patreon.com/slyph_mp4)
+[![donationalerts](https://files.catbox.moe/c410ko.svg)](https://www.donationalerts.com/r/slyph_mp4)
+
+<p align="center">
+  <a href="https://www.patreon.com/slyph_mp4"><img src="./assets/patreon-kitty-v2.gif" alt="Patreon" width="150" height="20"></a>
+</p>
 
 <p align="center">
   <img src="./assets/webcore-photo-v3.gif" alt="Animated webcore photo frame" width="368" height="242">

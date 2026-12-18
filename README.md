@@ -1,5 +1,5 @@
 <div align="center">
-<a href="https://github.com/slyphmp4?tab=repositories&amp;sort=updated"><img align="top" src="./assets/myspace/header-705e44d7b64f2b29f65670afaa4df497508a2df1.png" width="100%" alt="About me"></a><br>
+<a href="https://github.com/slyphmp4?tab=repositories&amp;sort=updated"><img align="top" src="./assets/myspace/header-5e8e37d8afc9c4373910836665b89c2c241f1337.png" width="100%" alt="About me"></a><br>
 <img align="top" src="./assets/myspace/likes-left.png" width="24.76%" alt=""><img align="top" src="./assets/myspace/what-i-like-animated.gif" width="50.48%" alt="what_i_like.dll — music and interests"><img align="top" src="./assets/myspace/likes-right.png" width="24.76%" alt=""><br>
 <a href="https://www.patreon.com/slyph_mp4"><img align="top" src="./assets/myspace/patreon-v4.gif" width="50%" alt="Patreon"></a><a href="https://www.donationalerts.com/r/slyph_mp4"><img align="top" src="./assets/myspace/donation-alerts.gif" width="50%" alt="DonationAlerts"></a><br>
 <a href="https://read-nekojiru.neocities.org/works"><img align="top" src="./assets/myspace/photo.gif" width="100%" alt="Frame"></a><br>

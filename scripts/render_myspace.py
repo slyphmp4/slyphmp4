@@ -38,7 +38,7 @@ if "--header-only" not in sys.argv:
     still("likes-left.png",(0,256,210,387))
     still("likes-right.png",(638,256,W,387))
     # Absorb the 16px spacer into the support row to avoid GitHub line-height gaps.
-    animated("patreon.gif",(0,387,424,439),"patreon-kitty-v2.gif",270,411)
+    animated("patreon-v4.gif",(0,387,424,439),"patreon-kitty-v4.gif",270,411)
     animated("donation-alerts.gif",(424,387,W,439),"donation-alerts-cat-v2.gif",428,411)
     animated("photo.gif",(0,439,W,707),"webcore-photo-v3.gif",240,447)
     animated("counter-java.gif",(0,707,394,741),"java-blinkie.gif",304,714)

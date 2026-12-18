@@ -4,9 +4,11 @@ import os
 import subprocess
 import urllib.request
 from pathlib import Path
+from datetime import datetime, timedelta, timezone
 from PIL import Image, ImageDraw, ImageFont
 
 OWNER = "slyphmp4"
+DISPLAY_TZ = timezone(timedelta(hours=2))
 ASSET = Path(__file__).resolve().parents[1] / "assets/webcore-cards-v3.png"
 
 
@@ -92,7 +94,8 @@ def render(rows):
         y = 129+i*18
         folder(d, 9, y+1)
         stamp = r["pushed_at"]
-        date = stamp[5:10].replace("-", "/")+" "+stamp[11:16]+"Z"
+        local = datetime.fromisoformat(stamp.replace("Z", "+00:00")).astimezone(DISPLAY_TZ)
+        date = local.strftime("%m/%d %H:%M") + "+02"
         dx = 235-round(mono.getlength(date))
         name = r["name"]
         if sans.getlength(name) > dx-32:

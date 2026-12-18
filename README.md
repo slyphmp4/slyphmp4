@@ -1,8 +1,8 @@
 ## Support me
-[![donationalerts](https://files.catbox.moe/c410ko.svg)](https://www.donationalerts.com/r/slyph_mp4)
 
 <p align="center">
   <a href="https://www.patreon.com/slyph_mp4"><img src="./assets/patreon-kitty-v2.gif" alt="Patreon" width="150" height="20"></a>
+  <a href="https://www.donationalerts.com/r/slyph_mp4"><img src="./assets/donation-alerts-cat-v2.gif" alt="DonationAlerts" width="150" height="20"></a>
 </p>
 
 <p align="center">

@@ -37,9 +37,9 @@ still("header.png",(0,0,W,256),("webcore-cards-v3.png",210,50))
 if "--header-only" not in sys.argv:
     still("likes-left.png",(0,256,210,387))
     still("likes-right.png",(638,256,W,387))
-    still("likes-bottom.png",(0,387,W,403))
-    animated("patreon.gif",(0,403,424,439),"patreon-kitty-v2.gif",270,411)
-    animated("donation-alerts.gif",(424,403,W,439),"donation-alerts-cat-v2.gif",428,411)
+    # Absorb the 16px spacer into the support row to avoid GitHub line-height gaps.
+    animated("patreon.gif",(0,387,424,439),"patreon-kitty-v2.gif",270,411)
+    animated("donation-alerts.gif",(424,387,W,439),"donation-alerts-cat-v2.gif",428,411)
     animated("photo.gif",(0,439,W,707),"webcore-photo-v3.gif",240,447)
     animated("counter-java.gif",(0,707,394,741),"java-blinkie.gif",304,714)
     still("counter-right.png",(544,707,W,741))

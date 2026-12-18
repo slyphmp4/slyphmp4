@@ -1,5 +1,3 @@
-## Support me
-
 <p align="center">
   <a href="https://www.patreon.com/slyph_mp4"><img src="./assets/patreon-kitty-v2.gif" alt="Patreon" width="150" height="20"></a>
   <a href="https://www.donationalerts.com/r/slyph_mp4"><img src="./assets/donation-alerts-cat-v2.gif" alt="DonationAlerts" width="150" height="20"></a>

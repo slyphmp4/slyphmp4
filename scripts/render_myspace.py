@@ -41,6 +41,6 @@ if "--header-only" not in sys.argv:
     animated("patreon-v4.gif",(0,387,424,439),"patreon-kitty-v4.gif",270,411)
     animated("donation-alerts.gif",(424,387,W,439),"donation-alerts-cat-v2.gif",428,411)
     animated("photo.gif",(0,439,W,707),"webcore-photo-v3.gif",240,447)
-    animated("counter-java.gif",(0,707,394,741),"java-blinkie.gif",304,714)
+    animated("counter-java-v2.gif",(0,707,394,741),"java-blinkie-v2.gif",304,714)
     still("counter-right.png",(544,707,W,741))
     still("footer.png",(0,741,W,H))

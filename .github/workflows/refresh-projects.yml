@@ -9,6 +9,7 @@ on:
       - 'README.md'
       - 'scripts/refresh_projects.py'
       - 'scripts/render_myspace.py'
+      - 'scripts/publish_header.py'
       - '.github/workflows/refresh-projects.yml'
 permissions:
   contents: write
@@ -37,9 +38,11 @@ jobs:
         run: python scripts/refresh_projects.py
       - name: Rebuild background header from updated cards
         run: python scripts/render_myspace.py --header-only
+      - name: Publish cache-safe header URL
+        run: python scripts/publish_header.py
       - name: Commit only when the panel changes
         run: |
-          git add assets/webcore-cards-v3.png assets/myspace/header.png
+          git add -A -- README.md assets/webcore-cards-v3.png assets/myspace
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
